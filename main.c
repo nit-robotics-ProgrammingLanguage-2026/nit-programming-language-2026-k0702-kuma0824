@@ -5,13 +5,25 @@ int func3(int a, int b);
 int main(void)
 {
     int n;
+    int result;
+
     scanf("%d", &n);
-    printf("%d", func3(10, n));
+
+    result = func3(10, n);
+
+    printf("%d", result);
+
     return 0;
 }
 
 int func3(int a, int b)
 {
-    /* TODO: a と b の差の絶対値を返す */
-    return 0;
+    if (a >= b)
+    {
+        return a - b;
+    }
+    else
+    {
+        return b - a;
+    }
 }
